@@ -1,5 +1,3 @@
-# Proton
-
 **Proton** contains useful commands for a server that anyone can use. It's really good for those type of essential things needed for a server.
 
 ## Commands
