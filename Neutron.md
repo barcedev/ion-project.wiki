@@ -12,7 +12,7 @@
 ## Permissions
 *Permissions* are made to be extremely easy to setup. All the commands follow the same rule; which is:
 
-`neutron.editchat`
+`neutron.chat`
 
 That is all you need to know for the permissions, all of the commands follow this.
 
