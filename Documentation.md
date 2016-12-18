@@ -31,3 +31,17 @@ Command | Permission | Alias
 /blacklist [argument] {player} | proton.blacklist & proton.blacklist.reset | *None*
 /whitelist [argument] {player} | proton.whitelist & proton.whitelist.reset | *None*
 /time [set] [argument] | proton.time | *None*
+
+## Neutron
+
+*[] = Required || {} = Optional*
+
+**Note** *`neutron.~.other` allows the sender to modify other player's status related to that command.*
+
+Command | Permission | Alias
+--- | --- | ---
+/chat create [name] | neutron.chat | *None*
+/chat remove [name] | neutron.chat | *None*
+/chat prefix [name] | neutron.chat | *None*
+/chat suffix [name] | neutron.chat | *None*
+/chat addPlayer [name] | neutron.chat | /chat setPlayer [name]
