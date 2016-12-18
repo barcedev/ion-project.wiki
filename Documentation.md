@@ -2,6 +2,7 @@
 ## Proton
 *[] = Required || () = Optional*
 **Note** *`*.other` allows the sender to modify other player's status related to that command.*
+
 Command | Permission | Alias
 --- | --- | ---
 /gm [number] (player) | proton.gm & proton.gm.other | *None*
