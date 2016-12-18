@@ -2,13 +2,13 @@
 
 ## Proton
 
-*[] = Required || () = Optional*
+*[] = Required || {} = Optional*
 
 **Note** *`proton.~.other` allows the sender to modify other player's status related to that command.*
 
 Command | Permission | Alias
 --- | --- | ---
-/gm [number] (player) | proton.gm & proton.gm.other | *None*
+/gm [number] {player} | proton.gm & proton.gm.other | *None*
 /fly (player) | proton.fly & proton.fly.other | *None*
 /tp [player] (player) | proton.tp & proton.tp.other | *None*
 /tphere [player] | proton.tphere | /s [player]
