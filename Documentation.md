@@ -50,7 +50,7 @@ Command | Permission | Alias
 
 *[] = Required || {} = Optional*
 
-**Note** *`neutron.chat` is the only permission. Please only apply the node to Administrative groups.*
+**Note** *`electron.~.other` allows the sender to modify other player's status related to that command.*
 
 Command | Permission | Alias
 --- | --- | ---
