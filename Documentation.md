@@ -54,7 +54,7 @@ Command | Permission | Alias
 
 Command | Permission | Alias
 --- | --- | ---
-/balance (player) | electron.balance, electron.balance.other | /money, /bal
+/balance {player} | electron.balance, electron.balance.other | /money, /bal
 /pay [amount] [player] | electron.pay | ~
 /request [amount] [player] | electron.request | ~
 /economy [argument] [amount] [player/*] | electron.economy | /eco
