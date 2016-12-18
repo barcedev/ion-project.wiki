@@ -1,5 +1,11 @@
 # Commands, Permissions, & more
 
+**Quick Links**
+
+> *[Proton]()*
+> **
+> **
+
 ## Proton
 
 *[] = Required || {} = Optional*
