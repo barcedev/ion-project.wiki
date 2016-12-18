@@ -17,20 +17,20 @@
 Command | Permission | Alias
 --- | --- | ---
 /gm [number] {player} | proton.gm, proton.gm.other | /gmc, /gms, /gma, /gmsp
-/fly {player} | proton.fly, proton.fly.other | *None*
-/tp [player] {player} | proton.tp, proton.tp.other | *None*
+/fly {player} | proton.fly, proton.fly.other | ~
+/tp [player] {player} | proton.tp, proton.tp.other | ~
 /tphere [player] | proton.tphere | /s
 /tpcoords [x] [y] [z] | proton.tpcoords | /tppos
-/sethome | proton.sethome | *None*
-/home {player} | proton.home, proton.home.other | *None*
-/setspawn | proton.setspawn | *None*
-/spawn {player} | proton.spawn, proton.spawn.other | *None*
-/vanish {player} | proton.vanish, proton.vanish.other | *None*
+/sethome | proton.sethome | ~
+/home {player} | proton.home, proton.home.other | ~
+/setspawn | proton.setspawn | ~
+/spawn {player} | proton.spawn, proton.spawn.other | ~
+/vanish {player} | proton.vanish, proton.vanish.other | ~
 /top | proton.top | *None*
-/speed [number] {player} | proton.speed, proton.speed.other | *None*
-/blacklist [argument] {player} | proton.blacklist, proton.blacklist.reset | *None*
-/whitelist [argument] {player} | proton.whitelist, proton.whitelist.reset | *None*
-/time [set] [argument] | proton.time | *None*
+/speed [number] {player} | proton.speed, proton.speed.other | ~
+/blacklist [argument] {player} | proton.blacklist, proton.blacklist.reset | ~
+/whitelist [argument] {player} | proton.whitelist, proton.whitelist.reset | ~
+/time [set] [argument] | proton.time | ~
 
 ## Neutron
 
@@ -40,11 +40,11 @@ Command | Permission | Alias
 
 Command | Permission | Alias
 --- | --- | ---
-/chat create [name] | neutron.chat | *None*
-/chat remove [name] | neutron.chat | *None*
-/chat prefix [name] | neutron.chat | *None*
-/chat suffix [name] | neutron.chat | *None*
-/chat addPlayer [name] | neutron.chat | /chat setPlayer [name]
+/chat create [name] | neutron.chat | ~
+/chat remove [name] | neutron.chat | ~
+/chat prefix [name] | neutron.chat | ~
+/chat suffix [name] | neutron.chat | ~
+/chat addPlayer [name] | neutron.chat | /chat setPlayer
 
 ## Electron
 
@@ -55,6 +55,6 @@ Command | Permission | Alias
 Command | Permission | Alias
 --- | --- | ---
 /balance (player) | electron.balance, electron.balance.other | /money, /bal
-/pay [amount] [player] | electron.pay | *None*
-/request [amount] [player] | electron.request | *None*
+/pay [amount] [player] | electron.pay | ~
+/request [amount] [player] | electron.request | ~
 /economy [argument] [amount] [player/*] | electron.economy | /eco
