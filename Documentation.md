@@ -1,6 +1,9 @@
 # Commands, Permissions, & more
+
 ## Proton
+
 *[] = Required || () = Optional*
+
 **Note** *`*.other` allows the sender to modify other player's status related to that command.*
 
 Command | Permission | Alias
