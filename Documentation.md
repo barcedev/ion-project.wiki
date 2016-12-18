@@ -20,6 +20,6 @@ Command | Permission | Alias
 /vanish {player} | proton.vanish & proton.vanish.other | *None*
 /top | proton.top | *None*
 /speed [number] {player} | proton.speed & proton.speed.other | *None*
-/blacklist [argument] {player} | proton.blacklist | *None*
-/whitelist [argument] {player} | proton.whitelist | *None*
+/blacklist [argument] {player} | proton.blacklist & proton.blacklist.reset | *None*
+/whitelist [argument] {player} | proton.whitelist & proton.whitelist.reset | *None*
 /time [set] [argument] | proton.time | *None*
