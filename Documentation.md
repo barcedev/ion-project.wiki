@@ -9,17 +9,17 @@
 Command | Permission | Alias
 --- | --- | ---
 /gm [number] {player} | proton.gm & proton.gm.other | *None*
-/fly (player) | proton.fly & proton.fly.other | *None*
-/tp [player] (player) | proton.tp & proton.tp.other | *None*
+/fly {player} | proton.fly & proton.fly.other | *None*
+/tp [player] {player} | proton.tp & proton.tp.other | *None*
 /tphere [player] | proton.tphere | /s [player]
 /tpcoords [x] [y] [z] | proton.tpcoords | /tppos [x] [y] [z]
 /sethome | proton.sethome | *None*
-/home (player) | proton.home & proton.home.other | *None*
+/home {player} | proton.home & proton.home.other | *None*
 /setspawn | proton.setspawn | *None*
-/spawn (player) | proton.spawn & proton.spawn.other | *None*
-/vanish (player) | proton.vanish & proton.vanish.other | *None*
+/spawn {player} | proton.spawn & proton.spawn.other | *None*
+/vanish {player} | proton.vanish & proton.vanish.other | *None*
 /top | proton.top | *None*
-/speed [number] (player) | proton.speed & proton.speed.other | *None*
-/blacklist [argument] (player) | proton.blacklist | *None*
-/whitelist [argument] (player) | proton.whitelist | *None*
+/speed [number] {player} | proton.speed & proton.speed.other | *None*
+/blacklist [argument] {player} | proton.blacklist | *None*
+/whitelist [argument] {player} | proton.whitelist | *None*
 /time [set] [argument] | proton.time | *None*
