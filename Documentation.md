@@ -19,8 +19,8 @@ Command | Permission | Alias
 /gm [number] {player} | proton.gm, proton.gm.other | /gmc, /gms, /gma, /gmsp
 /fly {player} | proton.fly, proton.fly.other | *None*
 /tp [player] {player} | proton.tp, proton.tp.other | *None*
-/tphere [player] | proton.tphere | /s [player]
-/tpcoords [x] [y] [z] | proton.tpcoords | /tppos [x] [y] [z]
+/tphere [player] | proton.tphere | /s
+/tpcoords [x] [y] [z] | proton.tpcoords | /tppos
 /sethome | proton.sethome | *None*
 /home {player} | proton.home, proton.home.other | *None*
 /setspawn | proton.setspawn | *None*
