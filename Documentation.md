@@ -26,7 +26,7 @@ Command | Permission | Alias
 /setspawn | proton.setspawn | ~
 /spawn {player} | proton.spawn, proton.spawn.other | ~
 /vanish {player} | proton.vanish, proton.vanish.other | ~
-/top | proton.top | *None*
+/top | proton.top | ~
 /speed [number] {player} | proton.speed, proton.speed.other | ~
 /blacklist [argument] {player} | proton.blacklist, proton.blacklist.reset | ~
 /whitelist [argument] {player} | proton.whitelist, proton.whitelist.reset | ~
