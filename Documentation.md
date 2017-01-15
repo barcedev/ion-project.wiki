@@ -30,7 +30,15 @@ Command | Permission | Alias
 /speed [number] {player} | proton.speed, proton.speed.other | ~
 /blacklist [argument] {player} | proton.blacklist, proton.blacklist.reset | ~
 /whitelist [argument] {player} | proton.whitelist, proton.whitelist.reset | ~
-/time [set] [argument] | proton.time | ~
+/time [argument] | proton.time | /day, /night
+/weather [argument] | proton.weather | /sun, /rain, /thunder
+/head [player] | proton.head | /skull, /playerhead
+/clear {player} | proton.clear, proton.clear.other | /ci, /clearinventory
+/heal {player} | proton.heal, proton.heal.other | ~
+/feed {player} | proton.feed, proton.feed.other | ~
+/maxhealth [integer] | proton.maxhealth | ~
+/rename [text] | proton.rename | ~
+
 
 ## Neutron
 
