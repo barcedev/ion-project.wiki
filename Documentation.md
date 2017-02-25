@@ -40,6 +40,9 @@ Command | Permission | Alias
 /maxhealth [integer] | proton.maxhealth | ~
 /rename [text] | proton.rename | ~
 /back | proton.back | ~
+/setwarp [warpName] | proton.setwarp | /warpset
+/warp [warpName] {player} | proton.warp, proton.warp.other | ~
+/warps | proton.warps | ~
 
 
 ## Neutron
