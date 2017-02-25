@@ -16,16 +16,17 @@
 
 Command | Permission | Alias
 --- | --- | ---
-/gm [number] {player} | proton.gm, proton.gm.other | /gmc, /gms, /gma, /gmsp
+/gamemode [number] {player} | proton.gm, proton.gm.other | /gmc, /gms, /gma, /gmsp, /gm
 /fly {player} | proton.fly, proton.fly.other | ~
 /tp [player] {player} | proton.tp, proton.tp.other | ~
 /tphere [player] | proton.tphere | /s
 /tpcoords [x] [y] [z] | proton.tpcoords | /tppos
+/tpall [player] | proton.tpall | ~
 /sethome | proton.sethome | ~
 /home {player} | proton.home, proton.home.other | ~
 /setspawn | proton.setspawn | ~
 /spawn {player} | proton.spawn, proton.spawn.other | ~
-/vanish {player} | proton.vanish, proton.vanish.other | ~
+/effect [player] [effect] [time] {tier} | proton.effect, proton.effect.other | ~
 /top | proton.top | ~
 /speed [number] {player} | proton.speed, proton.speed.other | ~
 /blacklist [argument] {player} | proton.blacklist, proton.blacklist.reset | ~
@@ -34,10 +35,11 @@ Command | Permission | Alias
 /weather [argument] | proton.weather | /sun, /rain, /thunder
 /head [player] | proton.head | /skull, /playerhead
 /clear {player} | proton.clear, proton.clear.other | /ci, /clearinventory
-/heal {player} | proton.heal, proton.heal.other | ~
-/feed {player} | proton.feed, proton.feed.other | ~
+/heal {player/*} | proton.heal, proton.heal.other, proton.heal.all | ~
+/feed {player/*} | proton.feed, proton.feed.other, proton.feed.all | ~
 /maxhealth [integer] | proton.maxhealth | ~
 /rename [text] | proton.rename | ~
+/back | proton.back | ~
 
 
 ## Neutron
