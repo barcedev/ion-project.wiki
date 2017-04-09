@@ -84,7 +84,7 @@ Command | Permission | Alias
 /globalSettings [flag] [value] | photon.settings.global | /gs
 /worldSettings [flag] [value] | photon.settings.world | /ws
 
-# Flags
+### Flags
 
 Flag | Description | Type
 --- | --- | ---
