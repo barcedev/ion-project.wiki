@@ -45,6 +45,8 @@ Command | Permission | Alias
 /setwarp [warpName] | proton.setwarp | /warpset
 /warp [warpName] {player} | proton.warp, proton.warp.other | ~
 /warps | proton.warps | ~
+/give [player] [item] {amount} | proton.give | /g
+/item [item] {amount} | proton.item | /i
 
 
 ## Neutron
