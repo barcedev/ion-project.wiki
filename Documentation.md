@@ -3,10 +3,9 @@
 **Quick Links**
 
 > *[Proton](https://github.com/Vehicola/ion-project/wiki/Documentation#proton)*
-
 > *[Neutron](https://github.com/Vehicola/ion-project/wiki/Documentation#neutron)*
-
 > *[Electron](https://github.com/Vehicola/ion-project/wiki/Documentation#electron)*
+> *[Photon](https://github.com/Vehicola/ion-project/wiki/Documentation#photon)*
 
 ## Proton
 
@@ -71,3 +70,22 @@ Command | Permission | Alias
 /pay [amount] [player] | electron.pay | ~
 /request [amount] [player] | electron.request | ~
 /economy [argument] [amount] [player/*] | electron.economy | /eco
+
+## Photon
+
+*[] = Required || {} = Optional*
+
+Command | Permission | Alias
+--- | --- | ---
+/photon flags | ~ | ~
+/globalSettings [flag] [value] | photon.settings.global | /gs
+/worldSettings [flag] [value] | photon.settings.world | /ws
+
+Flag | Description | Type
+--- | --- | ---
+monsterSpawning | Controls the value of Monster Spawning (Hostiles) | world
+animalSpawning | Controls the value of Animal Spawning (Passive) | world
+tileDrops | Controls drops from players, mobs, & block drops | world
+deathMessages | Controls broadcasting Death Messages | global
+chatMessages | Controls chat messages | global & world
+timeCycle | Controls time-flow | world
