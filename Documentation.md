@@ -84,6 +84,8 @@ Command | Permission | Alias
 /globalSettings [flag] [value] | photon.settings.global | /gs
 /worldSettings [flag] [value] | photon.settings.world | /ws
 
+# Flags
+
 Flag | Description | Type
 --- | --- | ---
 monsterSpawning | Controls the value of Monster Spawning (Hostiles) | world
