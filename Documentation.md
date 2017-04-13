@@ -18,7 +18,7 @@
 
 Command | Permission | Alias
 --- | --- | ---
-/gamemode [number] {player} | proton.gm, proton.gm.other | /gmc, /gms, /gma, /gmsp, /gm
+/gamemode [number] {player} | proton.gm/gamemode, proton.gm/gamemode.other | /gmc, /gms, /gma, /gmsp, /gm
 /fly {player} | proton.fly, proton.fly.other | ~
 /tp [player] {player} | proton.tp, proton.tp.other | ~
 /tphere [player] | proton.tphere | /s
@@ -47,6 +47,12 @@ Command | Permission | Alias
 /warps | proton.warps | ~
 /give [player] [item] {amount} | proton.give | /g
 /item [item] {amount} | proton.item | /i
+/giveall [item] {amount} | proton.give.all | ~
+/iteminfo (item) | proton.iteminfo | /itemdb
+/broadcast [text] | proton.broadcast | /alert
+/list | proton.list | /staff
+/lore [line] [text] | proton.lore | /setlore
+/killall [monsters/animals/*] | proton.killall | ~
 
 
 ## Neutron
